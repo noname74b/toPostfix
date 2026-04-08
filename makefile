@@ -1,6 +1,5 @@
-run: main
-	.\start.exe
-stack.o: stack.c stack.h
-	gcc -c stack.c -o stack.o
-main: poliz.c stack.o
-	gcc poliz.c stack.o -o start
+run: la2
+	./la2
+la2:la2.c stack.o numbers.o
+	gcc la2.c -o la2 -fsanitize=address
+
